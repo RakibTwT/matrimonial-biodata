@@ -1,0 +1,66 @@
+/* Harvard Crimson Theme */
+:root {
+    --harvard-crimson: #A51C30;
+    --harvard-gray: #f5f5f5;
+    --harvard-dark: #222;
+    --font-serif: 'Crimson Text', serif;
+    --font-sans: 'Roboto', sans-serif;
+}
+
+/* Body */
+body {
+    font-family: var(--font-sans);
+    background-color: var(--harvard-gray);
+    color: var(--harvard-dark);
+    margin: 0;
+    padding: 0;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    color: var(--harvard-crimson);
+}
+
+/* Harvard Form */
+.harvard-form {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-top: 2rem;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+.harvard-form label {
+    font-weight: 600;
+    font-family: var(--font-sans);
+    margin-bottom: .3rem;
+    display: inline-block;
+}
+
+.harvard-form input,
+.harvard-form select,
+.harvard-form textarea {
+    width: 100%;
+    padding: .6rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    font-size: .95rem;
+}
+
+.harvard-form button {
+    background-color: var(--harvard-crimson);
+    border: none;
+    padding: .7rem 1.5rem;
+    color: #fff;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.harvard-form button:hover {
+    background-color: #82162a;
+}

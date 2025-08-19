@@ -1,0 +1,16 @@
+# Prevent PHP or other script execution inside uploads/
+
+<FilesMatch "\.(php|php3|php4|php5|phtml|pl|py|jsp|asp|aspx|cgi)$">
+Deny from all
+</FilesMatch>
+
+# Only allow images
+
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|svg)$">
+Order Allow,Deny
+Allow from all
+</FilesMatch>
+
+# Disable directory listing
+
+Options -Indexes

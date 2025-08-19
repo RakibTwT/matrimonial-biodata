@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#A51C30" rx="12"/>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Crimson Text, serif" font-size="60" fill="white">H</text>
+</svg>
